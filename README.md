@@ -4,9 +4,11 @@ Android companion app for **Pad Relais Récepteur** on Xbox. It reads the contro
 
 ## Download
 
-[Pad-Relais-0.5.apk](https://github.com/idrisrupt/pad-relais/releases/download/v0.5/Pad-Relais-0.5.apk) · Android 8 or later
+[Pad-Relais-1.0.0.apk](https://github.com/idrisrupt/pad-relais/releases/download/v1.0.0/Pad-Relais-1.0.0.apk) · Android 8 or later
 
-SHA-256 `BBA1823A0CF8A433B756FF30A98AE68A206A8C2E9154655A75CD15136C953D30`
+SHA-256 `6B7AA872E62E056CC848812EB0E7D20FA2B41630877BD5B5A01D24EEBB8A91A3`
+
+If you installed version 0.5, uninstall it. Version 1.0.0 is a separate app. Turn on **+ Rond et R1** again from the new app if your phone needs it.
 
 ## Use
 
@@ -17,10 +19,10 @@ SHA-256 `BBA1823A0CF8A433B756FF30A98AE68A206A8C2E9154655A75CD15136C953D30`
 5. On the Xbox, enter the address shown on the phone and select **Se connecter**.
 6. Tap **Autoriser** on the phone. Keep the app open while you play.
 
-The local connection is not encrypted, so use a private network you trust. The app has no account, no ads and no analytics.
+The local connection is not encrypted, so use a private network you trust. The app has no account, no ads and no analytics. See the [privacy page](https://idrisrupt.github.io/pad-relais/).
 
 ## Français
 
-Appli Android qui accompagne **Pad Relais Récepteur** sur Xbox. Installez l'APK, connectez vos manettes au téléphone, touchez **Démarrer**, puis tapez l'adresse affichée sur la Xbox. Version de test.
+Appli Android qui accompagne **Pad Relais Récepteur** sur Xbox. Installez l'APK, connectez vos manettes au téléphone, touchez **Démarrer**, puis tapez l'adresse affichée sur la Xbox. Version de test. Si vous aviez la 0.5, désinstallez-la.
 
 PlayStation and Xbox are trademarks of their owners. Pad Relais is not affiliated with Sony or Microsoft.
